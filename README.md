@@ -4,6 +4,9 @@ Word-level diff rendered as HTML and opened in your browser. Single Python file,
 
 Built with proofreading and Indic text in mind: combining marks and ZWJ/ZWNJ stay glued to their word, so `हिंदी` diffs as one token while the danda (`।`) stays a separate token. Invisible joiners render as visible `⟨zwj⟩` / `⟨zwnj⟩` markers.
 
+![wordiff in unified mode](images/unified.png)
+![wordiff in inline mode](images/inline.png)
+
 ## Install
 
 Copy `wordiff` anywhere on your `PATH` and make it executable:
